@@ -1,0 +1,27 @@
+.выделение{
+color: blueviolet;
+font-weight: bold;
+}
+body{
+background:
+black;
+color: white;
+}
+
+
+.meta{
+    font-family: "Stick", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  
+      
+.список{
+  background: rgb(227, 237, 240);
+}
+
+.done {
+  color: darkseagreen;
+  text-decoration: line-through solid black 2px ;
+}
